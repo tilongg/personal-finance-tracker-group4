@@ -13,7 +13,7 @@ Front-end Web Development - Group final project
 
 ## Technologies
 
-React, React Router, Recharts, CSS, and Vite. React Context manages shared data, while `useState` and `useEffect` handle state and persistence.
+React, React Router, Recharts, CSS, Web Storage API, and Vite. React Context manages shared data, while `useState` and `useEffect` handle state and persistence.
 
 ## Run Locally
 
