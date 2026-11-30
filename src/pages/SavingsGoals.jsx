@@ -290,12 +290,12 @@ export default function SavingsGoals() {
                   <div className="goal-meta">
                     <span>{progress}% saved</span>
                     <span>
-                      {/* yay u reached ur goal, what a good job, now u can buy urself a new laptop or whatever it is u were saving for */}
-                      {saved > target
-                        ? `$${(saved - target).toLocaleString()} over target`
+                      {progress === 100
+                        ? `$${target.toLocaleString()} over target`
                         : isComplete
                         ? "Fully funded"
-                        : `$${remaining.toLocaleString()} to go`}
+                        : `$${remaining.toLocaleString()} to go`
+                      }
                     </span>
                   </div>
 
