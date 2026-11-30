@@ -4,7 +4,7 @@ import TransactionTable from "../components/transactions/TransactionTable";
 import EditTransactionModal from "../components/transactions/EditTransaction";
 import { useFinance } from "../contexts/FinanceContext";
 import { calculateFilteredNet,filterAndSortTransactions } from "../components/lib/finance";
-import { tags } from "../data/sampleData";
+import { incomeTags, tags } from "../data/sampleData";
 
 export default function Transactions() {
   const {
@@ -41,10 +41,19 @@ export default function Transactions() {
   const balance = totalIncome - totalExpense;
   const filteredTransactions = filterAndSortTransactions(transactions, filters);
   const filteredNet = calculateFilteredNet(filteredTransactions);
+  const categoryTags = filters.type === "income"
+    ? incomeTags
+    : filters.type === "expense"
+      ? tags.filter((tag) => !incomeTags.includes(tag))
+      : tags;
 
   function handleFilterChange(event) {
     const { name, value } = event.target;
-    setFilters((current) => ({ ...current, [name]: value }));
+    setFilters((current) =>
+      name === "type"
+        ? { ...current, type: value, tag: "" }
+        : { ...current, [name]: value }
+    );
   }
 
   function handleDelete(id) {
@@ -129,7 +138,7 @@ export default function Transactions() {
             onChange={handleFilterChange}
           >
             <option value="">All categories</option>
-            {tags.map((tag) => (
+            {categoryTags.map((tag) => (
               <option key={tag} value={tag}>
                 {tag}
               </option>
