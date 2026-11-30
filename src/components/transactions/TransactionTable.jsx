@@ -1,3 +1,5 @@
+import "../../styles/Transaction.css";
+
 function TransactionRow({ transaction, index, onDelete, onEdit }) {
   const isIncome = transaction.type === "income";
 
@@ -41,16 +43,16 @@ function TransactionRow({ transaction, index, onDelete, onEdit }) {
 export default function TransactionTable({ transactions, filteredNet, onDelete, onEdit }) {
   if (transactions.length === 0) {
     return (
-      <section className="card table-card">
+      <section className="card table-card transaction-table-card">
         <p>No transactions found.</p>
       </section>
     );
   }
 
   return (
-    <section className="card table-card">
-      <div className="table-wrapper">
-        <table className="simple-table">
+    <section className="card table-card transaction-table-card">
+      <div className="table-wrapper transaction-table-scroll">
+        <table className="simple-table transaction-table">
           <thead>
             <tr>
               <th>#</th>

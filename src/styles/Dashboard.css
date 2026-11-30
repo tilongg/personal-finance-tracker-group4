@@ -341,3 +341,91 @@
   .dashboard-donut-center {
   z-index: 1;
   }
+
+.dashboard-summary-card {
+  min-height: 118px;
+  padding: 23px;
+  border-color: rgba(214, 242, 255, 0.15);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 16px 38px rgba(0, 12, 24, 0.18);
+}
+
+.dashboard-summary-card h2 {
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.dashboard-summary-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--color-control);
+  border-radius: 15px;
+}
+
+.dashboard-income .dashboard-summary-icon {
+  background: rgba(120, 209, 8, 0.12);
+}
+
+.dashboard-expense .dashboard-summary-icon {
+  background: rgba(239, 83, 80, 0.14);
+}
+
+.dashboard-balance .dashboard-summary-icon {
+  background: rgba(8, 184, 208, 0.14);
+}
+
+.dashboard-section-header a {
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.dashboard-chart {
+  height: 290px;
+}
+
+.dashboard-caption {
+  color: var(--color-muted);
+}
+
+.dashboard-category-list li {
+  padding: 10px 0;
+  border-top: 1px solid rgba(66, 97, 116, 0.55);
+}
+
+.dashboard-transaction-list li {
+  padding: 17px 0;
+}
+
+.dashboard-transaction-description strong {
+  color: var(--color-text);
+}
+
+.dashboard-transaction-list > li > strong {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.dashboard-goal-list li {
+  padding: 17px 0;
+}
+
+.dashboard-empty a {
+  color: var(--color-primary);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+@media (max-width: 600px) {
+  .dashboard-summary-card {
+    min-height: 96px;
+    padding: 18px;
+  }
+
+  .dashboard-chart {
+    height: 250px;
+  }
+}

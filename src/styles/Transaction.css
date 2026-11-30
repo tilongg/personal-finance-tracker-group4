@@ -1,0 +1,65 @@
+.card.transaction-table-card {
+  overflow: hidden;
+  padding: 0;
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.table-wrapper.transaction-table-scroll {
+  overflow-x: auto;
+  border: 0;
+  border-radius: 0;
+  background: var(--color-surface);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.transaction-table {
+  min-width: 820px;
+  font-size: 16px;
+}
+
+.transaction-table th,
+.transaction-table td {
+  padding: 18px 16px;
+  border-bottom-color: var(--color-border);
+}
+
+.transaction-table th {
+  color: var(--color-muted);
+  background: #14232d;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.transaction-table tbody tr:hover {
+  background: rgba(42, 82, 102, 0.4);
+}
+
+.transaction-table tfoot td {
+  background: #14232d;
+}
+
+.transaction-table .tag {
+  padding: 4px 10px;
+  background: var(--color-control);
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.transaction-table .text-income,
+.transaction-table .text-expense {
+  font-size: 16px;
+  text-transform: none;
+}
+
+.transaction-table .btn-sm {
+  min-height: 32px;
+  padding: 6px 12px;
+  font-size: 14px;
+}
