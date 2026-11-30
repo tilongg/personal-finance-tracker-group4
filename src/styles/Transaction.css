@@ -1,4 +1,4 @@
-.transaction-table-card {
+.card.transaction-table-card {
   overflow: hidden;
   padding: 0;
   background: var(--color-surface);
@@ -8,7 +8,7 @@
   backdrop-filter: none;
 }
 
-.transaction-table-scroll {
+.table-wrapper.transaction-table-scroll {
   overflow-x: auto;
   border: 0;
   border-radius: 0;
