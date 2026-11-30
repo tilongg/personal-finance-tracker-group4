@@ -1,44 +1,47 @@
-# React + Vite
+# SaveYoMoney
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Front-end Web Development - Group final project
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Dashboard with financial summaries and interactive charts.
+- Income and expense tracking with category and month filters.
+- Savings goals with contributions and progress bars.
+- Mock login and logout.
+- Browser storage for transactions and savings goals.
+- Responsive layout with mobile navigation.
 
-## React Compiler
+## Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React, React Router, Recharts, CSS, and Vite. React Context manages shared data, while `useState` and `useEffect` handle state and persistence.
 
-## Expanding the ESLint configuration
+## Run Locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/tilongg/personal-finance-tracker-group4.git
+cd personal-finance-tracker-group4
+npm install
+npm run dev
+```
 
+Open the local URL shown in the terminal.
 
-## Starting up the server
+## Demo Login
 
-    npm install
-    npm run dev
+- Email — `admin@demo.com`
+- Password — `demo123`
 
+The login uses simulated authentication for demonstration purposes.
 
-i wrote somehtitng fonny but i didn't do anythign funnyasdadhasjdhas
-sadaksjdasjdhasjkhdasjd
+## Build
 
+```bash
+npm run build
+npm run preview
+```
 
-asdkjashdkjashdkjashd'as
-d
-asd
-asd
-sa
+## Team
 
-asdasjkldasdjlaksdjas
-asd
-asd
-asd
-asd
-sa
-d
-
-todo
-- add the edit in transaction
+- Tilong Phe
+- Sovichet Hangsoth
+- Yongjia Liv
