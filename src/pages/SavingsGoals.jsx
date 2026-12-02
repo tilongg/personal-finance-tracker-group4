@@ -172,6 +172,7 @@ export default function SavingsGoals() {
                 id="goal-title"
                 type="text"
                 className="form-control"
+                maxlength="100"
                 placeholder="e.g. New Laptop"
                 value={title}
                 onChange={(event) => setTitle(event.target.value)}

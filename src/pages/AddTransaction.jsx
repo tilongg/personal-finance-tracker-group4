@@ -131,6 +131,7 @@ export default function AddTransaction() {
                 rows={3}
                 placeholder="What was this for?"
                 className="form-control"
+                maxlength="40"
                 value={note}
                 onChange={(event) => setNote(event.target.value)}
               />
