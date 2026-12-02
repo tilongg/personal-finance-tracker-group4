@@ -90,6 +90,7 @@ export default function AddTransaction() {
                 type="number"
                 step="any"
                 min="0.01"
+                max="99999999999"
                 placeholder="e.g. 50"
                 className="form-control"
                 value={amount}
